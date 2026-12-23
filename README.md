@@ -19,6 +19,8 @@ urlFragment: azure-search-openai-demo
 
 # RAG chat app with Azure OpenAI and Azure AI Search (Python)
 
+> **Credit:** This repository is a copy of [Azure-Samples/azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo). All credit for the original work goes to its authors and contributors.
+
 This solution creates a ChatGPT-like frontend experience over your own documents using RAG (Retrieval Augmented Generation). It uses Azure OpenAI Service to access GPT models, and Azure AI Search for data indexing and retrieval.
 
 This solution's backend is written in Python. There are also [**JavaScript**](https://aka.ms/azai/js/code), [**.NET**](https://aka.ms/azai/net/code), and [**Java**](https://aka.ms/azai/java/code) samples based on this one. Learn more about [developing AI apps using Azure AI Services](https://aka.ms/azai).
